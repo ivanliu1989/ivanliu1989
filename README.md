@@ -22,16 +22,7 @@
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"/>
   </a>
   <a href="https://atanexus.com/" target="_blank">
-    <img src="https://img.shields.io/badge/AtaNexus-000000?style=for-the-badge&logo=safari&logoColor=white" alt="AtaNexus"/>
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/ivanliu1989">
-    <img src="https://github-readme-stats.vercel.app/api?username=ivanliu1989&show_icons=true&theme=dracula" alt="ivanliu1989's GitHub stats" />
-  </a>
-  <a href="https://github.com/ivanliu1989">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ivanliu1989&layout=compact&theme=dracula&hide=jupyter%20notebook,html,tcl" alt="ivanliu1989's top languages" />
+    <img src="https://img.shields.io/badge/Atanexus-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Atanexus"/>
   </a>
 </p>
 
@@ -51,30 +42,23 @@
 - [Industrializing AI & Machine Learning Applications with Kubeflow](https://medium.com/data-science/industrializing-ai-machine-learning-applications-with-kubeflow-5687bf56153f?source=rss-1a29b022afd------2)
 <!-- BLOG-POST-LIST:END -->
 
-### Recent Activity
-
-<!--START_SECTION:activity-->
-1. 🎉 Merged PR [#6](https://github.com/ivanliu1989/solo-edge/pull/6) in [ivanliu1989/solo-edge](https://github.com/ivanliu1989/solo-edge)
-2. 💪 Opened PR [#6](https://github.com/ivanliu1989/solo-edge/pull/6) in [ivanliu1989/solo-edge](https://github.com/ivanliu1989/solo-edge)
-<!--END_SECTION:activity-->
-
 ---
 
 ### About Me
 
 I'm a results-oriented engineering leader focused on turning rapidly evolving AI capabilities into systems that work reliably, at scale, in the real world. Currently **Forward Deployed Engineering Head, Gen AI at [Google](https://cloud.google.com/)**, based in Sydney, Australia — leading Forward Deployed Engineering (FDE) and AI Customer Engineering for Google Cloud's Digital Natives & Startups business across Australia and New Zealand.
 
-Alongside my role at Google, I'm the **Founder & Angel Investor at [AtaNexus](https://atanexus.com/)**, building human-centered AI agents and investing in early-stage technology companies across AI infrastructure, developer tools, and applied AI. My product thesis is that as AI systems become more capable, the bottleneck in software creation increasingly shifts from implementation to context, judgment, and knowing what to build. I'm also a co-author of two Packt books, an active angel investor (**Innovation Bay**, **Archangel Ventures**, **Startmate**), and a frequent speaker, mentor, and multi-award datathon winner.
+Alongside my role at Google, I'm the **Founder & Angel Investor at [Atanexus](https://atanexus.com/)**, building human-centered AI agents and investing in early-stage technology companies across AI infrastructure, developer tools, and applied AI. My product thesis is that as AI systems become more capable, the bottleneck in software creation increasingly shifts from implementation to context, judgment, and knowing what to build. I'm also a co-author of two Packt books, an active angel investor (**Innovation Bay**, **Archangel Ventures**, **Startmate**), and a frequent speaker, mentor, and multi-award datathon winner.
 
 ---
 
 ### 🛠️ Currently Building & Investing
 
 -   **Production GenAI & Agentic Systems** — partnering with high-growth technology companies and startups across AuNZ to design, prototype, and productionise agentic AI solutions on Google Cloud.
--   **[AtaNexus](https://atanexus.com/)** — studio for AI agents that actually help, with 5 live products in production: **LeapEdge Clip** (YouTube-to-trade research dossier powered by Gemini), **LeapEdge** (DITM LEAP options scanner), **MyPathOS** (AI-powered destiny mapping), **CitizenReady** (AI citizenship coach), and **Prompt Cheat** (Chrome extension prompt-ops toolkit). Follow launches on [Product Hunt](https://www.producthunt.com/@tianxiang_liu).
+-   **[Atanexus](https://atanexus.com/)** — studio for AI agents that actually help, with 5 live products in production: **LeapEdge Clip** (YouTube-to-trade research dossier powered by Gemini), **LeapEdge** (DITM LEAP options scanner), **MyPathOS** (AI-powered destiny mapping), **CitizenReady** (AI citizenship coach), and **Prompt Cheat** (Chrome extension prompt-ops toolkit). Follow launches on [Product Hunt](https://www.producthunt.com/@tianxiang_liu).
 -   **[solo-edge](https://github.com/ivanliu1989/solo-edge)** — the AI-fleet harness for solo builders shipping with coding agents (5 CI gates, 8 production receipts).
 -   **Agent harnesses, evaluation & MCP tooling** — composable workflows, model migration & eval gates, and Model Context Protocol reference implementations ([mcp-client-server](https://github.com/ivanliu1989/mcp-client-server), [mcp-weather](https://github.com/ivanliu1989/mcp-weather)).
--   **Early-Stage Angel Investing** — backing ambitious founders in AI infrastructure, developer tools, and applied AI through **AtaNexus**, **Innovation Bay**, **Archangel Ventures** (LP), and **Startmate** (*First Believers*).
+-   **Early-Stage Angel Investing** — backing ambitious founders in AI infrastructure, developer tools, and applied AI through **Atanexus**, **Innovation Bay**, **Archangel Ventures** (LP), and **Startmate** (*First Believers*).
 
 ---
 
@@ -106,19 +90,21 @@ Alongside my role at Google, I'm the **Founder & Angel Investor at [AtaNexus](ht
 
 ### 📌 Featured & Pinned Projects
 
--   **[AVAZU-CTR-Prediction](https://github.com/ivanliu1989/AVAZU-CTR-Prediction)** — CTR prediction system for online advertising (⭐ 31).
--   **[Predict-click-through-rates-on-display-ads](https://github.com/ivanliu1989/Predict-click-through-rates-on-display-ads)** — display advertising ML research on Criteo data (⭐ 17).
--   **[SwiftKey-Natural-language](https://github.com/ivanliu1989/SwiftKey-Natural-language)** — predictive text capstone with SwiftKey (⭐ 16).
--   **[Real-time-Mobile-Video-Object-Detection](https://github.com/ivanliu1989/Real-time-Mobile-Video-Object-Detection)** — TensorFlow object detection on mobile (⭐ 15).
--   **[Driver-Telematics-Analysis](https://github.com/ivanliu1989/Driver-Telematics-Analysis)** — driver behaviour patterns from telematics data (⭐ 13).
--   **[Mapbox-Navigation-React-Native](https://github.com/ivanliu1989/Mapbox-Navigation-React-Native)** — Mapbox turn-by-turn nav in React Native (⭐ 10).
+-   **[ivanliu1989/solo-edge](https://github.com/ivanliu1989/solo-edge)** — AI-fleet harness for solo builders shipping with coding agents.
+-   **[ivanliu1989/mcp-client-server](https://github.com/ivanliu1989/mcp-client-server)** — Model Context Protocol client/server reference implementation.
+-   **[ivanliu1989/mcp-weather](https://github.com/ivanliu1989/mcp-weather)** — MCP weather server reference implementation.
+-   **[AtaNexus/langfuse-terraform-gcp](https://github.com/AtaNexus/langfuse-terraform-gcp)** — Terraform module to deploy Langfuse on GCP.
+-   **[AtaNexus/atanexus-finetuning](https://github.com/AtaNexus/atanexus-finetuning)** — Modular toolkit for fine-tuning and serving conversational LLMs (LlamaFactory + FastAPI).
+-   **[AtaNexus/atanexus-phoenix](https://github.com/AtaNexus/atanexus-phoenix)** — Scripts to deploy and manage Arize Phoenix on GCP Compute Engine.
+
+*Earlier starred ML & Kaggle work:* [AVAZU-CTR-Prediction](https://github.com/ivanliu1989/AVAZU-CTR-Prediction) (⭐ 31) · [Real-time-Mobile-Video-Object-Detection](https://github.com/ivanliu1989/Real-time-Mobile-Video-Object-Detection) (⭐ 15)
 
 ---
 
 ### 💼 Professional Experience & Ventures
 
 -   **[Google](https://cloud.google.com/)** — Forward Deployed Engineering Head, Gen AI *(current)*
--   **[AtaNexus](https://atanexus.com/)** — Founder & Angel Investor *(current)*
+-   **[Atanexus](https://atanexus.com/)** — Founder & Angel Investor *(current)*
 -   **[Nearmap](https://www.nearmap.com/)** — Snr Director of ML Ops, Infrastructure & Engineering
 -   **[Atlassian](https://www.atlassian.com/)** — Snr Engineering Manager, AI/ML Platform
 -   **[Rokt](https://www.rokt.com/)** — Director of Engineering, ML & MLOps
@@ -128,7 +114,7 @@ Alongside my role at Google, I'm the **Founder & Angel Investor at [AtaNexus](ht
 
 ### 🌱 Angel Investing & Startup Ecosystem
 
--   **[AtaNexus](https://atanexus.com/)** — Founder & Angel Investor (AI infrastructure, developer tools & applied AI)
+-   **[Atanexus](https://atanexus.com/)** — Founder & Angel Investor (AI infrastructure, developer tools & applied AI)
 -   **[Innovation Bay](https://innovationbay.com/)** — Angel Investor
 -   **[Archangel Ventures](https://www.archangel.vc/)** — Limited Partner
 -   **[Startmate](https://www.startmate.com/)** — First Believers, Angel Investing
