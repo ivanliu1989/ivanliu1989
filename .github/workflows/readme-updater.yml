@@ -23,11 +23,3 @@ jobs:
           blog_post_list_start_marker: "<!-- BLOG-POST-LIST:START -->"
           blog_post_list_end_marker: "<!-- BLOG-POST-LIST:END -->"
           disable_html_encoding: true
-      - name: Update recent activity
-        uses: jamesgeorge007/github-activity-readme@4aefbfa1c222d70537dc6a02f0519266aab2b1ea # v0.5.0
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          COMMIT_MSG: "docs: update README with recent activity"
-          MAX_LINES: 10
-          TARGET_FILE: "./README.md"
