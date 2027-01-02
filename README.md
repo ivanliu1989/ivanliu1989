@@ -48,7 +48,7 @@
 
 I'm a results-oriented engineering leader focused on turning rapidly evolving AI capabilities into systems that work reliably, at scale, in the real world. Currently **Forward Deployed Engineering Head, Gen AI at [Google](https://cloud.google.com/)**, based in Sydney, Australia — leading Forward Deployed Engineering (FDE) and AI Customer Engineering for Google Cloud's Digital Natives & Startups business across Australia and New Zealand.
 
-Alongside my role at Google, I'm the **Founder & Angel Investor at [Atanexus](https://atanexus.com/)**, building human-centered AI agents and investing in early-stage technology companies across AI infrastructure, developer tools, and applied AI. My product thesis is that as AI systems become more capable, the bottleneck in software creation increasingly shifts from implementation to context, judgment, and knowing what to build. I'm also a co-author of two Packt books, an active angel investor (**Innovation Bay**, **Archangel Ventures**, **Startmate**), and a frequent speaker, mentor, and multi-award datathon winner.
+Alongside my role at Google, I'm the **Founder & Angel Investor at [Atanexus](https://atanexus.com/)**, building human-centered AI agents and investing in early-stage technology companies across AI infrastructure, developer tools, and applied AI. My product thesis is that as AI systems become more capable, the bottleneck in software creation increasingly shifts from implementation to context, judgment, and knowing what to build. I'm also a co-author of two Packt books, an active angel investor (**Innovation Bay**, **Archangel Ventures**, **Startmate**, **XA Network**), and a frequent speaker, mentor, and multi-award datathon winner.
 
 ---
 
@@ -58,7 +58,7 @@ Alongside my role at Google, I'm the **Founder & Angel Investor at [Atanexus](ht
 -   **[Atanexus](https://atanexus.com/)** — studio for AI agents that actually help, with 6 live products in production: **[CiteProof](https://citeproof.atanexus.com)** (AI-search blind-spot auditor & verified answer hub), **LeapEdge Clip** (YouTube-to-trade research dossier powered by Gemini), **LeapEdge** (DITM LEAP options scanner), **MyPathOS** (AI-powered destiny mapping), **CitizenReady** (AI citizenship coach), and **Prompt Cheat** (Chrome extension prompt-ops toolkit). Follow launches on [Product Hunt](https://www.producthunt.com/@tianxiang_liu).
 -   **[solo-edge](https://github.com/ivanliu1989/solo-edge)** — the AI-fleet harness for solo builders shipping with coding agents (5 CI gates, 8 production receipts).
 -   **Agent harnesses, evaluation & MCP tooling** — composable workflows, model migration & eval gates, and Model Context Protocol reference implementations ([mcp-client-server](https://github.com/ivanliu1989/mcp-client-server), [mcp-weather](https://github.com/ivanliu1989/mcp-weather)).
--   **Early-Stage Angel Investing** — backing ambitious founders in AI infrastructure, developer tools, and applied AI through **Atanexus**, **Innovation Bay**, **Archangel Ventures** (LP), and **Startmate** (*First Believers*).
+-   **Early-Stage Angel Investing** — backing ambitious founders in AI infrastructure, developer tools, and applied AI through **Atanexus**, **Innovation Bay**, **Archangel Ventures** (LP), **Startmate** (*First Believers*), and **XA Network**.
 
 ---
 
@@ -105,8 +105,8 @@ Alongside my role at Google, I'm the **Founder & Angel Investor at [Atanexus](ht
 
 -   **[Google](https://cloud.google.com/)** — Forward Deployed Engineering Head, Gen AI *(current)*
 -   **[Atanexus](https://atanexus.com/)** — Founder & Angel Investor *(current)*
--   **[Nearmap](https://www.nearmap.com/)** — Snr Director of ML Ops, Infrastructure & Engineering
--   **[Atlassian](https://www.atlassian.com/)** — Snr Engineering Manager, AI/ML Platform
+-   **[Nearmap](https://www.nearmap.com/)** — Senior Director of ML Ops, Infrastructure & Engineering
+-   **[Atlassian](https://www.atlassian.com/)** — Senior Engineering Manager, AI/ML Platform
 -   **[Rokt](https://www.rokt.com/)** — Director of Engineering, ML & MLOps
 -   **Trendii** — Co-founder & CTO
 
@@ -118,6 +118,7 @@ Alongside my role at Google, I'm the **Founder & Angel Investor at [Atanexus](ht
 -   **[Innovation Bay](https://innovationbay.com/)** — Angel Investor
 -   **[Archangel Ventures](https://www.archangel.vc/)** — Limited Partner
 -   **[Startmate](https://www.startmate.com/)** — First Believers, Angel Investing
+-   **[XA Network](https://xanetwork.co/)** — Member (tech leadership & angel investing network)
 
 ---
 
