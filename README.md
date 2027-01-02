@@ -105,8 +105,8 @@ Alongside my role at Google, I'm the **Founder & Angel Investor at [Atanexus](ht
 
 -   **[Google](https://cloud.google.com/)** — Forward Deployed Engineering Head, Gen AI *(current)*
 -   **[Atanexus](https://atanexus.com/)** — Founder & Angel Investor *(current)*
--   **[Nearmap](https://www.nearmap.com/)** — Snr Director of ML Ops, Infrastructure & Engineering
--   **[Atlassian](https://www.atlassian.com/)** — Snr Engineering Manager, AI/ML Platform
+-   **[Nearmap](https://www.nearmap.com/)** — Senior Director of ML Ops, Infrastructure & Engineering
+-   **[Atlassian](https://www.atlassian.com/)** — Senior Engineering Manager, AI/ML Platform
 -   **[Rokt](https://www.rokt.com/)** — Director of Engineering, ML & MLOps
 -   **Trendii** — Co-founder & CTO
 
